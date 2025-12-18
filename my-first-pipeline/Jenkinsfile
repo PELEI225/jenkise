@@ -9,11 +9,6 @@ pipeline {
       }
     }
    } 
-  stage('Build') {
-            steps {
-                // Commande de build selon ton projet
-                sh 'mvn clean install'   // Exemple pour un projet Java Maven
-                // ou sh 'npm install && npm run build' pour Node.js
-            }
+ 
         }
 }
